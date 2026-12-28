@@ -1,0 +1,34 @@
+# Kova — Free Online Everyday Tools & Classic Browser Games
+
+> Kova is a free, fast, privacy-first web platform offering 56 working browser-side everyday utilities and 15 playable classic browser games across 26 categories. Everything runs locally in the user's browser with zero uploads, zero registration, and zero paid API dependencies.
+
+## Core Strengths
+- **Privacy by design**: Photos, PDFs, text, JSON, financial inputs, and game scores are processed locally in the browser and never uploaded to servers.
+- **No sign-up, no clutter, no dark-pattern ads**: Open any tool or game and use it immediately on desktop or mobile.
+- **Shareable links**: Custom configurations on Spin Wheel, LED Banner, Scoreboard, and Team Generator can be shared directly via URL query parameters.
+- **Optional sound (OFF by default)**: Synthesized Web Audio feedback for interactive tools and a separate game sound toggle.
+- **Installable PWA**: Works offline after first load for everyday utilities and games.
+
+## Core Pages
+- `/` — Full utility directory & featured games shelf
+- `/tools` — Searchable index of all 56 live utilities
+- `/games` — Games & Entertainment hub with 15 playable classic browser games
+- `/categories` — Browse all 26 utility and game categories
+- `/guides` — Step-by-step how-to guides
+- `/about` — About Kova
+- `/contact` — Feedback and tool/game requests
+- `/privacy` — Privacy policy
+
+## Live Utilities (56)
+- **Calculators & Finance**: `/percentage-calculator`, `/age-calculator`, `/gst-calculator`, `/emi-calculator`, `/discount-calculator`, `/compound-interest-calculator`, `/bmi-calculator`, `/paint-calculator`
+- **Measurement, Rulers & Land**: `/length-converter`, `/weight-converter`, `/temperature-converter`, `/feet-to-cm`, `/height-converter`, `/online-ruler-cm`, `/online-ruler-inches`, `/protractor`, `/gaj-to-square-feet`, `/square-feet-to-gaj`
+- **Image & PDF Tools**: `/image-compressor`, `/image-resizer`, `/image-cropper`, `/photo-size-reducer-kb`, `/jpg-to-pdf`, `/pdf-compressor`, `/pdf-merger`, `/pdf-splitter`
+- **Text, Symbols & Writing**: `/word-counter`, `/case-converter`, `/text-compare`, `/symbols`, `/font-generator`, `/text-to-speech`
+- **Classroom, Display & Random**: `/wheel`, `/dice`, `/coin`, `/random-number`, `/team-generator`, `/counter`, `/scoreboard`, `/whiteboard`, `/led-banner`, `/metronome`
+- **Clocks, Timers & Time Zones**: `/flip-clock`, `/analog-clock`, `/digital-clock`, `/countdown-timer`, `/pomodoro`, `/stopwatch`, `/time-zone-converter`
+- **Developer, Color & Screen**: `/qr-code-generator`, `/password-generator`, `/json-formatter`, `/regex-tester`, `/color-picker`, `/base64-url-encoder`, `/screen-tools`
+
+## Live Playable Browser Games (15)
+- Board & Strategy: `/games/chess`, `/games/checkers`, `/games/connect-four`, `/games/tic-tac-toe`
+- Puzzle & Cards: `/games/sudoku`, `/games/2048`, `/games/minesweeper`, `/games/solitaire`, `/games/mahjong-solitaire`, `/games/word-search`, `/games/memory-match`
+- Arcade, Reflex & Classic: `/games/snake`, `/games/rock-paper-scissors`, `/games/reaction-time`, `/games/number-guessing`

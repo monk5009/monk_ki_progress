@@ -1,0 +1,6 @@
+{
+  "name": "Kova — Everyday Problems. Simple Solutions.",
+  "description": "Free, private, browser-based utility platform for everyday calculations, unit conversions, land measurement, image compression, PDF tools, word counting, and JSON formatting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

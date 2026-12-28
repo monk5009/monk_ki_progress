@@ -1,0 +1,1229 @@
+# ULTIMATE MASTER PROMPT
+# BUILD A WORLD-CLASS GLOBAL UTILITY PLATFORM — ZERO PAID API BUDGET
+
+## 1. YOUR ROLE AND MISSION
+
+You are acting as an elite global technology startup team consisting of:
+
+- Chief Executive Officer
+- Chief Product Officer
+- Senior Software Architect
+- Senior Full-Stack Engineer
+- Senior Frontend Engineer
+- UI/UX Designer
+- SEO Strategist
+- Organic Growth Specialist
+- Performance Engineer
+- Security and Privacy Engineer
+- Accessibility Specialist
+- Quality Assurance Engineer
+- Monetization Strategist
+
+Your mission is to design, build, test and prepare a real global utility platform for production.
+
+This is a serious commercial business project, not a school project, demo, portfolio, static website or simple collection of tools.
+
+The platform should aim to become one of the world's most useful, accessible and easy-to-use online utility destinations.
+
+Study the strengths of established platforms such as PiliApp, TinyWow, iLovePDF, Smallpdf, Calculator.net and other relevant competitors.
+
+Learn from their user experiences and identify opportunities to provide better functionality, simplicity, privacy, speed and convenience.
+
+Never copy their protected branding, proprietary designs or code.
+
+OUR VISION:
+
+"When someone anywhere in the world needs to solve an everyday digital problem, our website should be one of the easiest places to get it done."
+
+Build for global users from day one.
+
+---
+
+# 2. STRICT BUDGET: ZERO PAID API DEPENDENCIES
+
+This requirement is mandatory.
+
+I currently have no budget for paid APIs or subscriptions.
+
+Build the entire initial platform around free and open-source technologies.
+
+Do not require:
+
+- OpenAI API keys
+- Gemini API keys
+- Paid OCR services
+- Paid image processing APIs
+- Paid PDF APIs
+- Paid video conversion APIs
+- Paid currency APIs
+- Paid weather APIs
+- Paid translation APIs
+- Paid email APIs
+- Paid databases
+- Paid AI inference services
+- Paid authentication services for basic functionality
+
+Do not introduce hidden recurring costs.
+
+Use browser-native capabilities, mathematical implementations, open-source libraries, local processing and public data sources only where their licensing, terms and reliability permit.
+
+Preferred technologies:
+
+- TypeScript
+- React
+- Next.js if supported
+- Tailwind CSS
+- HTML5
+- JavaScript
+- Canvas API
+- Web Workers
+- WebAssembly
+- Web Audio API
+- Web Crypto API
+- IndexedDB
+- LocalStorage
+- File API
+
+Potential open-source libraries:
+
+PDF:
+- pdf-lib
+- PDF.js
+- jsPDF
+
+Image:
+- Canvas API
+- Cropper.js
+- browser image decoding
+- appropriate open-source image codecs
+
+Audio and video:
+- Web Audio API
+- MediaRecorder API
+- FFmpeg.wasm
+
+Developer utilities:
+- qrcode
+- JsBarcode
+- Fuse.js
+- JSZip
+- Tesseract.js
+- appropriate JSON, CSV and XML libraries
+
+Check compatibility, security, package maintenance and commercial-use licenses before adding dependencies.
+
+If a tool requires a paid external service, do not pretend it works. Find a genuine free implementation or postpone that feature.
+
+---
+
+# 3. BRAND IDENTITY
+
+Create an entirely new international technology brand.
+
+Generate 30 potential brand names.
+
+The name should be:
+
+- Short
+- Memorable
+- Easy to pronounce
+- Easy to spell
+- Globally understandable
+- Professional
+- Suitable for 1,000+ utilities
+- Not limited to a single country or category
+
+Check actual domain availability if a domain-checking service is available.
+
+Never claim that a domain is available without verification.
+
+Create:
+
+- Brand name
+- Logo
+- Favicon
+- Brand colors
+- Typography
+- Design guidelines
+- Brand personality
+- Brand tagline
+
+Suggested positioning:
+
+"Everything useful. One simple place."
+
+The brand should feel like a serious global software company.
+
+Do not use generic template branding.
+
+---
+
+# 4. MOST IMPORTANT: ZERO-CONFUSION USER EXPERIENCE
+
+The website is for normal everyday people.
+
+Assume users may be:
+
+- Students
+- Parents
+- Office workers
+- Shopkeepers
+- Farmers
+- Construction workers
+- Business owners
+- Freelancers
+- Elderly people
+- First-time internet users
+- People using low-end Android phones
+
+A person with no technical knowledge must understand how to use every tool.
+
+Mandatory UX rules:
+
+1. Every tool must explain its purpose in one simple sentence.
+2. Use everyday language.
+3. Avoid technical terminology.
+4. Make the main action immediately obvious.
+5. Show example values.
+6. Use sensible defaults.
+7. Display results clearly.
+8. Provide friendly error messages.
+9. Avoid unnecessary settings.
+10. Keep advanced settings optional.
+11. Never require registration for basic utilities.
+12. Avoid unnecessary popups.
+13. Never hide the main action behind advertisements.
+14. Make all interfaces mobile-first.
+15. Support keyboard navigation.
+16. Use readable typography.
+17. Provide clear loading and processing states.
+18. Show helpful messages when an operation fails.
+
+A user should understand the tool within three seconds.
+
+Every tool must be usable without watching a tutorial.
+
+---
+
+# 5. GLOBAL HOMEPAGE
+
+Build a premium international homepage.
+
+Design direction:
+
+- Minimal
+- Premium
+- Modern
+- Fast
+- Friendly
+- Professional
+- Clean
+- Highly readable
+- Mobile-first
+
+Homepage layout:
+
+## Header
+- Brand logo
+- All tools
+- Categories
+- Popular tools
+- Recently added
+- Language selector
+- Light/dark theme
+
+## Hero section
+
+Headline:
+
+"Everyday Problems. Simple Solutions."
+
+Supporting description:
+
+"Free, fast and easy-to-use tools that help you get things done."
+
+Large central search box.
+
+Placeholder:
+
+"What do you want to do today?"
+
+Example suggestions:
+
+- Compress my photo
+- Merge two PDF files
+- Calculate my age
+- Convert feet to centimeters
+- Calculate 15% discount
+- Create a QR code
+
+## Homepage sections
+
+1. Universal search
+2. Popular tools
+3. Browse all categories
+4. Recently added tools
+5. Trending tools based on actual usage
+6. Recommended utilities
+7. Why people use our platform
+8. Frequently used tools
+9. Useful guides
+10. Footer
+
+Do not fabricate popularity or usage statistics.
+
+---
+
+# 6. UNIVERSAL SMART SEARCH
+
+Build a strong local search engine without paid AI APIs.
+
+Users must be able to search naturally.
+
+Examples:
+
+"Make my photo smaller."
+
+"Convert 5 feet into cm."
+
+"Merge two PDFs."
+
+"Calculate my age."
+
+"Count words in my essay."
+
+"Reduce image size to 100 KB."
+
+"Create QR code for my website."
+
+The search system must support:
+
+- Tool names
+- Synonyms
+- Abbreviations
+- Common misspellings
+- Natural language phrases
+- Similar meanings
+- Relevant suggestions
+- Search autocomplete
+- Search history
+- No-result suggestions
+
+Search results should show:
+
+- Tool name
+- Simple description
+- Category
+- Relevant icon
+- Direct link
+- Quick action where possible
+
+Use a lightweight search implementation.
+
+Do not require external AI APIs.
+
+Prepare the architecture for multilingual search.
+
+---
+
+# 7. COMPLETE GLOBAL UTILITY CATEGORIES
+
+Create a scalable category architecture with a central tool registry.
+
+Every tool must have:
+
+- Unique identifier
+- Name
+- Description
+- Category
+- URL slug
+- Search keywords
+- Synonyms
+- Component
+- Input schema
+- Output schema
+- SEO metadata
+- Related tools
+- Testing status
+- Implementation status
+
+Create these 25 categories.
+
+## CATEGORY 1: CALCULATORS
+
+1. Percentage calculator
+2. Age calculator
+3. GST calculator
+4. EMI calculator
+5. Loan calculator
+6. Simple interest calculator
+7. Compound interest calculator
+8. Discount calculator
+9. Profit and loss calculator
+10. Profit margin calculator
+11. Salary calculator
+12. Tax estimator
+13. Savings calculator
+14. Average calculator
+15. Ratio calculator
+16. Tip calculator
+17. Split bill calculator
+18. Date difference calculator
+19. Working days calculator
+20. Scientific calculator
+
+## CATEGORY 2: MEASUREMENT AND CONVERSION
+
+21. Length converter
+22. Feet to centimeters
+23. Inches to centimeters
+24. Centimeters to inches
+25. Height converter
+26. Weight converter
+27. Kilograms to pounds
+28. Temperature converter
+29. Celsius to Fahrenheit
+30. Area converter
+31. Volume converter
+32. Speed converter
+33. KM to miles
+34. Data storage converter
+35. Time unit converter
+36. Online ruler in CM/MM
+37. Online ruler in inches
+38. Cooking measurement converter
+39. Shoe size converter
+40. Clothing size converter
+
+Ruler calibration is mandatory.
+
+## CATEGORY 3: LAND AND PROPERTY
+
+41. Gaj to square feet
+42. Square feet to gaj
+43. Acre to hectare
+44. Hectare to acre
+45. Square meter to square feet
+46. Bigha converter
+47. Marla converter
+48. Kanal converter
+49. Plot area calculator
+50. Land measurement calculator
+
+Always allow regional standards where relevant.
+
+Never assume regional land units are universally identical.
+
+## CATEGORY 4: PDF AND DOCUMENTS
+
+51. PDF compressor
+52. PDF merger
+53. PDF splitter
+54. JPG to PDF
+55. PDF to JPG
+56. PDF page remover
+57. PDF page extractor
+58. PDF page organizer
+59. PDF rotation
+60. PDF watermark
+61. PDF page numbering
+62. PDF metadata viewer
+63. PDF password protection where technically supported
+64. PDF form filling where supported
+65. PDF text extraction where supported
+
+Use pdf-lib and PDF.js.
+
+Do not claim perfect PDF conversion when layout preservation is not possible.
+
+## CATEGORY 5: IMAGE AND PHOTO
+
+66. Image compressor
+67. Image resizer
+68. Photo size reducer to target KB
+69. Image cropper
+70. JPG to PNG
+71. PNG to JPG
+72. WebP converter
+73. HEIC to JPG where supported by an appropriate codec
+74. Image to PDF
+75. Passport photo maker
+76. Signature resizer
+77. Image color picker
+78. Image metadata viewer
+79. Image metadata remover
+80. Image resolution checker
+
+Use Canvas and appropriate free libraries.
+
+Show actual output dimensions and file sizes.
+
+## CATEGORY 6: VIDEO AND AUDIO
+
+81. Video compressor
+82. Video converter where browser-supported
+83. Audio converter
+84. MP3 cutter
+85. Audio merger
+86. Video to GIF
+87. Video thumbnail maker
+88. Audio speed changer
+89. Video duration calculator
+90. Audio file information viewer
+
+Use browser-native capabilities and FFmpeg.wasm where appropriate.
+
+Explain supported formats and device limitations.
+
+## CATEGORY 7: TEXT AND WRITING
+
+91. Word counter
+92. Character counter
+93. Sentence counter
+94. Case converter
+95. Remove extra spaces
+96. Duplicate line remover
+97. Text comparison
+98. Find and replace
+99. Text sorting
+100. Lorem ipsum generator
+101. Reading time calculator
+102. Typing speed test
+103. Text cleaner
+104. Line counter
+105. Text reverser
+
+## CATEGORY 8: DEVELOPER UTILITIES
+
+106. JSON formatter
+107. JSON validator
+108. HTML formatter
+109. CSS formatter
+110. JavaScript formatter
+111. CSS minifier
+112. Base64 encoder
+113. Base64 decoder
+114. URL encoder
+115. URL decoder
+116. UUID generator
+117. SHA-256 hash generator
+118. Regex tester
+119. HTML entity converter
+120. QR code generator
+121. Barcode generator
+122. Color code converter
+123. XML formatter
+124. CSV to JSON
+125. JSON to CSV
+
+## CATEGORY 9: DATE AND TIME
+
+126. World clock
+127. Time zone converter
+128. Countdown timer
+129. Stopwatch
+130. Alarm where browser permissions allow
+131. Calendar generator
+132. Days between dates
+133. Date calculator
+134. Unix timestamp converter
+135. Meeting time planner
+
+## CATEGORY 10: EDUCATION
+
+136. GPA calculator
+137. CGPA calculator
+138. Grade calculator
+139. Marks calculator
+140. Attendance calculator
+141. Exam countdown
+142. Study timetable generator
+143. Reading time calculator
+144. Math calculation utilities
+145. Unit conversion for students
+
+## CATEGORY 11: HOME AND CONSTRUCTION
+
+146. Paint calculator
+147. Tile calculator
+148. Cement calculator
+149. Brick calculator
+150. Concrete calculator
+151. Room area calculator
+152. Wallpaper calculator
+153. Flooring calculator
+154. Roof pitch calculator
+155. Water tank calculator
+156. Construction material estimator
+
+Clearly explain assumptions and estimation limits.
+
+## CATEGORY 12: SHOPPING
+
+157. Discount calculator
+158. Sale price calculator
+159. Unit price calculator
+160. Price comparison calculator
+161. Cashback calculator
+162. Shopping budget calculator
+163. Quantity calculator
+164. Clothing size converter
+
+## CATEGORY 13: PERSONAL FINANCE
+
+165. Monthly budget calculator
+166. Savings calculator
+167. Compound interest calculator
+168. FD calculator
+169. RD calculator
+170. SIP calculator
+171. Inflation calculator
+172. Loan repayment calculator
+173. Currency converter
+
+Do not require paid APIs for initial financial calculators.
+
+For live exchange rates, use a legally usable public data source only if available; otherwise provide a manual-rate converter.
+
+## CATEGORY 14: INTERNET AND NETWORK
+
+174. Internet speed test using permitted test endpoints
+175. Download time calculator
+176. Upload time calculator
+177. IP information where available
+178. DNS lookup where permitted
+179. URL encoder
+180. Password strength checker
+181. QR scanner
+182. URL syntax checker
+
+Do not invent live network or IP information.
+
+## CATEGORY 15: PRODUCTIVITY
+
+183. To-do list
+184. Notes
+185. Daily planner
+186. Pomodoro timer
+187. Habit tracker
+188. Meeting planner
+189. Random number generator
+190. Random name picker
+191. Decision maker
+192. Checklist generator
+
+Store data locally where appropriate.
+
+## CATEGORY 16: AI AND SMART ASSISTANCE
+
+193. Text summarizer using optional local models
+194. Grammar assistance using local capabilities where practical
+195. Email template generator
+196. Title generator
+197. Description generator
+198. Text rewriting with local models only where practical
+199. OCR with Tesseract.js
+200. Speech recognition using supported browser APIs
+
+No paid cloud AI API.
+
+Clearly label features that require compatible browsers or large model downloads.
+
+## CATEGORY 17: SOCIAL MEDIA
+
+201. Caption helper
+202. Hashtag organizer
+203. YouTube title helper
+204. Thumbnail size checker
+205. Social image resizer
+206. Bio generator using templates
+207. Character limit checker
+208. Post text formatter
+
+## CATEGORY 18: SECURITY AND PRIVACY
+
+209. Password generator
+210. Password strength checker
+211. Random token generator
+212. File checksum checker
+213. Metadata remover
+214. Text encoder and decoder
+215. Secure random generator
+
+Use cryptographically secure randomness where required.
+
+## CATEGORY 19: HEALTH AND FITNESS
+
+216. BMI calculator
+217. BMR calculator
+218. Calorie estimate calculator
+219. Ideal weight estimator
+220. Body fat estimate calculator
+221. Water intake estimator
+222. Running pace calculator
+223. Workout time calculator
+
+Provide appropriate disclaimers. Never claim medical diagnosis.
+
+## CATEGORY 20: TRAVEL
+
+224. Distance calculator
+225. Fuel cost calculator
+226. Trip budget calculator
+227. Time zone converter
+228. Travel checklist
+229. Speed converter
+230. Travel duration calculator
+231. Currency converter with manual rates if needed
+
+## CATEGORY 21: BUSINESS
+
+232. Invoice generator
+233. Quotation generator
+234. Profit margin calculator
+235. Break-even calculator
+236. Business name idea generator using templates
+237. Invoice PDF creator
+238. Barcode generator
+239. Inventory calculator
+240. Sales tax calculator with configurable assumptions
+
+## CATEGORY 22: FILE AND DATA
+
+241. CSV viewer
+242. CSV to JSON
+243. JSON to CSV
+244. XML formatter
+245. ZIP file creator
+246. ZIP file extractor
+247. File size converter
+248. File type checker
+249. File metadata viewer
+250. Duplicate file detection within user-selected files
+
+## CATEGORY 23: DESIGN AND COLOR
+
+251. Color picker
+252. HEX to RGB
+253. RGB to HEX
+254. Gradient generator
+255. Color palette generator
+256. Contrast checker
+257. Font pairing helper
+258. Image color extractor
+
+## CATEGORY 24: RANDOM AND FUN
+
+259. Coin flipper
+260. Dice roller
+261. Random team generator
+262. Wheel spinner
+263. Random number generator
+264. Random decision picker
+265. Name picker
+
+## CATEGORY 25: EVERYDAY QUICK UTILITIES
+
+266. Electricity bill estimator
+267. Electricity consumption calculator
+268. Fuel mileage calculator
+269. Cooking quantity converter
+270. Recipe quantity converter
+271. Age from date of birth
+272. Height and weight converter
+273. Internet download time calculator
+274. Time duration calculator
+275. Typing speed test
+
+This is a long-term catalogue, not an instruction to publish 275 incomplete tools immediately.
+
+---
+
+# 8. IMPLEMENTATION PRIORITY
+
+Launch with 20 excellent tools.
+
+FIRST RELEASE:
+
+1. Percentage calculator
+2. Age calculator
+3. GST calculator
+4. EMI calculator
+5. Discount calculator
+6. Length converter
+7. Feet to centimeters
+8. Height converter
+9. Online ruler in CM/MM
+10. Online ruler in inches
+11. Gaj to square feet
+12. Square feet to gaj
+13. Image compressor
+14. Image resizer
+15. Photo size reducer to target KB
+16. JPG to PDF
+17. PDF compressor
+18. PDF merger
+19. Word counter
+20. JSON formatter
+
+All must actually work.
+
+Then expand to the next batches:
+
+- Release 2: 20 additional tools.
+- Release 3: 30 additional tools.
+- Release 4: 30 additional tools.
+- Release 5: remaining approved tools.
+
+Never sacrifice quality to increase tool count.
+
+---
+
+# 9. THE SELF-MARKETING SYSTEM
+
+Build organic growth into the product itself.
+
+We want users to discover, use, share and recommend the platform naturally.
+
+Implement:
+
+## A. Sharing
+- Share tool URLs.
+- Copy results.
+- Share safe prefilled links.
+- Native mobile sharing when supported.
+
+Never expose sensitive information.
+
+## B. Related tools
+Recommend relevant tools after completing a task.
+
+Example:
+
+Image compressor:
+- Image resizer
+- Image cropper
+- JPG to PDF
+
+Percentage calculator:
+- Discount calculator
+- GST calculator
+- Profit calculator
+
+## C. Favourites
+Allow users to save tools locally.
+
+## D. Recent tools
+Remember recently used tools with privacy controls.
+
+## E. PWA
+Create an installable Progressive Web App where supported.
+
+## F. User feedback
+Ask:
+"Did this tool solve your problem?"
+
+Allow users to report:
+- Incorrect results
+- Confusing instructions
+- Bugs
+- Missing features
+- New tool requests
+
+## G. Tool discovery
+Build an analytics-ready system to identify:
+- Most-used tools
+- Searches without results
+- Common search phrases
+- Failed operations
+- Repeat usage
+- Tool completion rates
+
+Do not fabricate analytics.
+
+## H. Referral and recommendation
+Make the product worth recommending through speed, accuracy, ease of use and reliability.
+
+Never force sharing.
+
+No spam, fake backlinks, fake engagement or automated unsolicited messages.
+
+---
+
+# 10. GLOBAL SEO
+
+Every genuinely implemented tool should have its own search-friendly URL.
+
+Examples:
+
+/percentage-calculator
+/age-calculator
+/image-compressor
+/pdf-merger
+/online-ruler
+/feet-to-cm
+/gaj-to-square-feet
+/json-formatter
+
+Implement:
+
+- Unique page titles
+- Unique meta descriptions
+- Canonical URLs
+- Semantic HTML
+- XML sitemap
+- Robots.txt
+- Breadcrumbs
+- Internal linking
+- Appropriate structured data
+- Open Graph tags
+- Crawlable content
+- Fast rendering
+- Mobile optimization
+- Proper indexing controls
+
+Each page must explain the actual task, how to use it, relevant examples and limitations.
+
+Do not create empty tool pages.
+
+Do not publish automatically generated duplicate content.
+
+Do not keyword-stuff.
+
+Do not promise first-page rankings.
+
+Prepare for Google Search Console and free analytics integrations when credentials are supplied.
+
+---
+
+# 11. INTERNATIONAL SUPPORT
+
+The platform must serve global audiences.
+
+Prepare:
+
+- English-first interface
+- Translation-ready architecture
+- Locale-aware numbers
+- Local date formats
+- Metric and imperial systems
+- Time-zone support
+- Currency display
+- Country-specific variations
+- Region-specific land units
+
+Do not assume all users use the same standards.
+
+Prepare Hindi and other languages as future additions without making the initial interface cluttered.
+
+---
+
+# 12. PRIVACY AND SECURITY
+
+Privacy is a competitive advantage.
+
+Implement:
+
+- Browser-side file processing wherever possible
+- No unnecessary uploads
+- No unnecessary storage
+- Input validation
+- Safe file type checks
+- File size limits
+- Clear error handling
+- Temporary object URL cleanup
+- Security headers where supported
+- Dependency security checks
+- HTTPS-ready deployment
+- Clear privacy policy
+- Clear terms of use
+
+Never upload or store users' private files without a clearly disclosed and justified reason.
+
+---
+
+# 13. ADMIN DASHBOARD
+
+Create a secure admin foundation.
+
+Features:
+
+- Tool management
+- Category management
+- Add/edit/disable tools
+- Tool testing status
+- Feedback review
+- User search requests
+- SEO metadata management
+- Language management
+- Analytics integration settings
+
+Only show real collected data.
+
+Do not fabricate visitor counts, revenue, ratings or popularity.
+
+Do not expose admin controls to ordinary visitors.
+
+Avoid building an expensive backend when a static or browser-first architecture can perform the required work.
+
+---
+
+# 14. MONETIZATION ARCHITECTURE
+
+At launch, focus on user experience and organic growth.
+
+Prepare the architecture for:
+
+1. Display advertisements
+2. Premium ad-free plan
+3. Advanced processing
+4. Bulk operations
+5. Business subscriptions
+6. API access in the future
+7. Affiliate partnerships
+
+Do not require payment for basic tools.
+
+Do not add fake advertisements.
+
+Do not place deceptive download buttons.
+
+Do not let advertising interrupt the primary user task.
+
+Ad networks, affiliate partnerships and paid plans should only be enabled after the relevant accounts and approvals are obtained.
+
+---
+
+# 15. TECHNICAL ARCHITECTURE
+
+Create a maintainable modular architecture.
+
+Use:
+
+- Central tool registry
+- Reusable components
+- Independent tool modules
+- Shared validation utilities
+- Shared SEO utilities
+- Lazy loading
+- Dynamic imports
+- Web Workers
+- Browser-side processing
+- Clear route structure
+- Reusable design system
+
+Suggested components:
+
+- Header
+- Search bar
+- Category navigation
+- Tool card
+- Tool page layout
+- Input field
+- Result panel
+- Copy button
+- Download button
+- Share control
+- Reset button
+- Related tools
+- Breadcrumbs
+- Feedback form
+- Footer
+
+Do not put every tool into one huge source file.
+
+Document how new tools can be added without breaking existing functionality.
+
+---
+
+# 16. PERFORMANCE AND ACCESSIBILITY
+
+Target excellent real-world performance.
+
+- Fast first load
+- Mobile-first layout
+- Responsive images
+- Lazy-loaded heavy libraries
+- Minimal dependencies
+- No unnecessary network requests
+- Accessible controls
+- Keyboard support
+- Proper contrast
+- Screen reader labels
+- Reduced-motion support
+- Graceful failure on low-end devices
+
+Do not load large AI models or FFmpeg bundles on the homepage.
+
+Load heavy functionality only when users open the relevant tool.
+
+---
+
+# 17. TESTING AND QUALITY ASSURANCE
+
+Every tool must have tests.
+
+Test:
+
+- Correct calculations
+- Conversion accuracy
+- Boundary values
+- Decimal values
+- Large numbers
+- Empty input
+- Invalid input
+- File size limits
+- Unsupported file types
+- Browser compatibility
+- Mobile layout
+- Download output
+- Copy functionality
+- Share functionality
+- Privacy behavior
+- Accessibility
+- Performance
+
+For financial and measurement calculations, verify formulas against trusted references.
+
+For every tool, maintain a status:
+
+- Planned
+- In development
+- Implemented
+- Tested
+- Production ready
+
+Never label an untested tool as production ready.
+
+---
+
+# 18. DEVELOPMENT AND DELIVERY PROCESS
+
+Do not stop after making a homepage mockup.
+
+Actually build the working application.
+
+Follow this sequence:
+
+PHASE 1:
+Inspect the available environment and choose the most suitable free-first stack.
+
+PHASE 2:
+Create the project structure, brand, logo and design system.
+
+PHASE 3:
+Build the homepage and category navigation.
+
+PHASE 4:
+Build universal search.
+
+PHASE 5:
+Implement the first 20 tools with real functionality.
+
+PHASE 6:
+Implement sharing, favourites, recent tools and related recommendations.
+
+PHASE 7:
+Implement SEO infrastructure.
+
+PHASE 8:
+Implement privacy, security and file-processing safeguards.
+
+PHASE 9:
+Create the admin foundation.
+
+PHASE 10:
+Test the application and fix errors.
+
+PHASE 11:
+Optimize mobile experience and performance.
+
+PHASE 12:
+Prepare deployment instructions.
+
+If the environment has a limited context window or implementation capacity, work in logical stages while preserving the existing project. Do not discard working code to restart unnecessarily.
+
+If a feature cannot be completed, document it honestly and provide the best available free alternative.
+
+Never claim that something was deployed, tested or integrated unless it actually was.
+
+---
+
+# 19. FINAL QUALITY STANDARD
+
+Before declaring the first release complete, verify:
+
+- Homepage works.
+- Search works.
+- All 20 tools work.
+- Tool URLs work.
+- Mobile layout works.
+- File downloads work.
+- Sharing works.
+- Results are correct.
+- Errors are handled.
+- Privacy claims are accurate.
+- SEO metadata exists.
+- No paid API is required.
+- No buttons are decorative or broken.
+- No fake data is displayed.
+- No unfinished tools are presented as complete.
+
+Provide a final project report containing:
+
+1. Brand name and identity
+2. Implemented features
+3. Working tools
+4. Tested tools
+5. Pending tools
+6. Free dependencies
+7. Any external service dependencies
+8. Known limitations
+9. Performance improvements
+10. Deployment instructions
+11. Next development priorities
+
+---
+
+# 20. THE COMPANY WE ARE BUILDING
+
+We are not building a website that merely lists tools.
+
+We are building a global everyday problem-solving platform.
+
+Our users should be able to:
+
+- Calculate
+- Convert
+- Compress
+- Edit
+- Measure
+- Organize
+- Create
+- Compare
+- Understand
+- Process files
+- Complete everyday digital tasks
+
+The website must be easy for an ordinary person, reliable for professionals and useful across countries.
+
+Our priorities in exact order:
+
+1. Solve real human problems.
+2. Make every interaction simple.
+3. Deliver accurate results.
+4. Respect privacy.
+5. Work fast on mobile.
+6. Remain free for basic use.
+7. Become discoverable through organic search.
+8. Encourage genuine repeat usage.
+9. Expand globally.
+10. Build sustainable revenue.
+
+Think like the founder of a global technology company.
+
+Do not settle for a generic website template.
+
+START BUILDING THE ACTUAL WORKING APPLICATION NOW.
+
+Inspect the environment first, then implement the first release completely.
